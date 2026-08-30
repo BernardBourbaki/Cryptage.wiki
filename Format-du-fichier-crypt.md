@@ -56,9 +56,9 @@ Tous les entiers sont encodés en **little-endian**.
 
 | Élément | Taille | Génération          | Rôle                                      |
 |---------|--------|---------------------|-------------------------------------------|
-| Salt    | 32 o   | `RAND_bytes()`      | Sel unique pour la dérivation Argon2id    |
-| Nonce   | 12 o   | `RAND_bytes()`      | Nonce unique pour AES-256-GCM             |
-| Tag     | 16 o   | Produit par GCM     | Authentification de l’intégrité + AAD     |
+| Salt    | 32 o   | `RAND_bytes()`      | Sel unique (standard Argon2)              |
+| Nonce   | 12 o   | `RAND_bytes()`      | Nonce unique (taille recommandée pour GCM)|
+| Tag     | 16 o   | Produit par GCM     | Authentification de l’intégrité + AAD (taille maximale GCM) |
 
 Salt et Nonce sont stockés **en clair** (c’est normal et requis).  
 Le Tag est vérifié **avant** de rendre le plaintext (échec → rejet du fichier).
@@ -137,6 +137,6 @@ Offset  Hexadécimal (extrait)                  Signification
 
 ## Référence code source
 
-- Définition du format et constantes : `Cryptage.h` (`AAD_LEN`, `SALT_LEN`, `NONCE_LEN`, `TAG_LEN`, `CURRENT_VERSION`, `MIN_ENCRYPTED_SIZE`, etc.)
+- Définition du format et constantes : [`Cryptage.h`](https://github.com/BernardBourbaki/Cryptage/blob/main/Cryptage.h) (`AAD_LEN`, `SALT_LEN`, `NONCE_LEN`, `TAG_LEN`, `CURRENT_VERSION`, `MIN_ENCRYPTED_SIZE`, etc.)
 - Écriture / lecture : `encrypt_data()` et `decrypt_data()` dans `Cryptage_Core.c`
 ```
