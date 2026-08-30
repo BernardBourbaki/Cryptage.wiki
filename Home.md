@@ -8,4 +8,6 @@ Programme de chiffrement de fichiers open source pour Windows, en AES-256-GCM av
 
 - [[Architecture]] — organisation des fichiers sources, modèle de threads, état partagé.
 
-D'autres pages (format `.crypt`, CI) viendront compléter cette liste.
+- [[CI et outils statiques]] — tests automatisés, cppcheck et CodeQL : ce qui bloque le build et ce qui ne fait que remonter des alertes.
+
+D'autres pages (format `.crypt`) viendront compléter cette liste.
