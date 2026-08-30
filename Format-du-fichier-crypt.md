@@ -26,7 +26,3 @@ L'AAD (données authentifiées mais non chiffrées) est elle-même structurée e
 | 20 | 4 octets | Paramètre mémoire Argon2id, `mem_kib` (little-endian) |
 
 `CURRENT_VERSION` vaut `370` : ce numéro identifie le **format du fichier**, inchangé depuis la V37 — à ne pas confondre avec le numéro de version du programme (V38.0.7 au moment de la rédaction de cette page).
-
-## Note
-
-Le commentaire court à côté de `#define AAD_LEN 24` dans `Cryptage.h` (`Version(4) + Reserved(16) + MemKiB(4)`) est obsolète — il omet le champ « longueur du texte en clair » et grossit la zone réservée en conséquence. Les offsets réels (`Reserved(12) + PlaintextLen(4)`), utilisés ci-dessus, font foi.
