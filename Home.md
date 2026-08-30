@@ -10,4 +10,4 @@ Programme de chiffrement de fichiers open source pour Windows, en AES-256-GCM av
 
 - [[CI et outils statiques]] — tests automatisés, cppcheck et CodeQL : ce qui bloque le build et ce qui ne fait que remonter des alertes.
 
-D'autres pages (format `.crypt`) viendront compléter cette liste.
+- [[Format du fichier crypt]] — structure binaire du `.crypt` (AAD, sel, nonce, tag, ciphertext), détail du contenu de l'AAD.
