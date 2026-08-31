@@ -90,6 +90,15 @@ Ces valeurs font partie intégrante du format (certaines sont fixes, d’autres 
 
 Le logiciel calcule par défaut `mem_kib` = 25 % de la RAM disponible (borné entre 4 Mio et 1 Gio, défaut 16 Mio en cas d’échec).
 
+## Justification des paramètres
+
+Le couple (t=3, p=1) ne reprend pas telle quelle une configuration unique d'une norme ; il combine deux choix indépendants adaptés à un usage desktop mono-utilisateur :
+
+- **t=3** reprend le nombre de passes de l'option « mémoire limitée » de la RFC 9106 (qui l'associe à p=4 et m=64 Mio), ici combiné à une mémoire dynamique nettement supérieure (jusqu'à 1 Gio) plutôt qu'à du parallélisme.
+- **p=1** reprend le degré de parallélisme recommandé par l'OWASP Password Storage Cheat Sheet : une seule voie de calcul, cohérente avec un programme qui traite une opération à la fois sur la machine de l'utilisateur.
+- Ce choix privilégie la mémoire sur le parallélisme : une mémoire élevée est coûteuse à paralléliser à bas coût pour un attaquant, contrairement au calcul pur qu'un matériel dédié (GPU/ASIC) accélère plus facilement.
+- Le sel de 32 octets utilisé ici est le double des 16 octets recommandés par la RFC 9106 pour cet usage, à coût quasi nul.
+
 ## Validation lors du déchiffrement
 
 Le programme effectue les contrôles suivants (dans l’ordre) :
