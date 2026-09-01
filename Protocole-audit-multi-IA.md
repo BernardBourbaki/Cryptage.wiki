@@ -132,4 +132,4 @@ Contrairement au travail sur `v38.0.3` (banc d'essai fixe pour comparer les IA e
 
 Une synthèse consolidée de trois rapports d’audit structurel du dépôt a été soumise à une validation croisée par huit modèles d’IA : **Grok, Qwen, ChatGPT, DeepSeek, Gemini, Perplexity, Copilot et Mistral**. Les huit ont unanimement retenu la synthèse de ChatGPT.
 
-→ [[Voir le rapport complet : Audit structurel multi-IA — 2026-09-02](https://chatgpt.com/c/Audit-structurel-multi-IA-2026-09-02)](Audit-structurel-multi-IA-2026-09-02)
+→ Voir le rapport complet : [[ Audit structurel multi-IA — 2026-09-02]]
