@@ -127,3 +127,9 @@ Contrairement au travail sur `v38.0.3` (banc d'essai fixe pour comparer les IA e
 **La clause resserrée de l'Article 0** (demande explicite et nommée de fichiers en cas d'échec des outils) n'a, elle, jamais été sollicitée dans ce cas : à chaque blocage de l'API GitHub, Grok a basculé sur d'autres outils natifs déjà prévus par le protocole (`raw.githubusercontent.com`, pages HTML, requêtes directes) sans jamais avoir besoin de demander à l'utilisateur de coller un fichier.
 
 *Un seul audit, une seule IA : ce résultat illustre le mécanisme, il ne constitue pas une certification de l'absence d'anomalie sur `v38.0.6`.*
+
+## Audit structurel multi-IA — 2026-09-02
+
+Une synthèse consolidée de trois rapports d’audit structurel du dépôt a été soumise à une validation croisée par huit modèles d’IA : **Grok, Qwen, ChatGPT, DeepSeek, Gemini, Perplexity, Copilot et Mistral**. Les huit ont unanimement retenu la synthèse de ChatGPT.
+
+→ [[Voir le rapport complet : Audit structurel multi-IA — 2026-09-02](https://chatgpt.com/c/Audit-structurel-multi-IA-2026-09-02)](Audit-structurel-multi-IA-2026-09-02)
