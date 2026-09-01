@@ -444,4 +444,4 @@ Le dépôt apparaît, dans le périmètre strictement défini, **structurellemen
 
 Ce constat est limité à la présence, l'accessibilité et la cohérence des ressources publiées. Il ne constitue ni un audit du code source, ni un audit cryptographique, ni une certification de sécurité.
 
-← Retour au [[Protocole d'audit multi-IA]]
+← Retour au [[Protocole audit multi IA]]
