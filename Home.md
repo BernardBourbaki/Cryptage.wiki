@@ -12,4 +12,4 @@ Programme de chiffrement de fichiers open source pour Windows, en AES-256-GCM av
 
 - [[Format du fichier crypt]] — structure binaire du `.crypt` (AAD, sel, nonce, tag, ciphertext), détail du contenu de l'AAD.
 
-- [[Changelog]] — historique détaillé des versions, de la V37 à la V38.0.7.
+- [[Changelog]] — historique détaillé des versions, de la V37 à la V38.0.8.
