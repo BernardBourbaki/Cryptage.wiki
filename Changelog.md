@@ -2,6 +2,17 @@
 
 Historique des versions de Cryptage. Format inspiré de [[Keep a Changelog](https://keepachangelog.com/fr/1.1.0/)](https://keepachangelog.com/fr/1.1.0/).
 
+## [38.0.8] - 2026-09-12
+
+### Corrigé
+
+* **Interface** : dernier ajustement cosmétique — harmonisation des marges (bandes blanches à droite et en bas). L’interface Windows est maintenant parfaitement équilibrée.
+
+### Compatibilité
+
+* Format .crypt inchangé : compatibilité totale V38.0.7 ↔ V38.0.8.
+* Compilation : MSVC / MinGW-w64 avec OpenSSL 3.2+.
+
 ## [38.0.7] - 2026-08-28
 
 ### Corrigé
