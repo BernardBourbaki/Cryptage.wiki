@@ -47,7 +47,7 @@ Tous les entiers sont encodés en **little-endian**.
 | 20                | 4      | uint32 LE | `mem_kib` — paramètre mémoire Argon2id     |
 
 - **Version 370** : identifie le format de fichier (inchangé depuis la V37).  
-  À ne pas confondre avec le numéro de version du programme (V38.0.7 au moment de la rédaction).
+  À ne pas confondre avec le numéro de version du programme (V38.0.8 au moment de la rédaction).
 - **Zone réservée (offsets 4-15)** : place laissée pour de futures extensions. Actuellement initialisée à zéro et ignorée.
 - **Longueur du plaintext** : utilisée pour allouer le buffer de sortie et vérifier la cohérence de taille.
 - **mem_kib** : valeur réellement utilisée lors du chiffrement (calculée dynamiquement ou forcée). Le déchiffrement reprend exactement cette valeur.
