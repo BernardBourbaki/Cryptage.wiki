@@ -1,6 +1,6 @@
 # Changelog
 
-Historique des versions de Cryptage. Format inspiré de [[Keep a Changelog](https://keepachangelog.com/fr/1.1.0/)](https://keepachangelog.com/fr/1.1.0/).
+Historique des versions de Cryptage. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
 ## [38.0.8] - 2026-09-12
 
